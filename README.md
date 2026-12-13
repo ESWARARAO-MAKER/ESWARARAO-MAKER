@@ -34,7 +34,7 @@ I describe this work in words only; the code belongs to the companies.
 | **Backend** | Node.js, Express, FastAPI, WebSockets, REST |
 | **Frontend** | React, React Native |
 | **Data** | PostgreSQL (pgvector), MongoDB, MySQL, Redis |
-| **Ops** | Docker, AWS EC2, Nginx, GitHub Actions |
+| **Ops** | Docker (local development), AWS EC2, Nginx |
 
 ## Find me
 
