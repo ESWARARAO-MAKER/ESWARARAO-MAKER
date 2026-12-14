@@ -17,6 +17,16 @@ A research agent for NSE-listed companies. Every claim in an answer carries a nu
 
 **Not done yet:** the 50-question evaluation set, so I claim no accuracy figure.
 
+## Also built
+
+### [turbo-starter](https://github.com/ESWARARAO-MAKER/turbo-starter)
+
+A pnpm and Turborepo template for new web products, with a responsive todo app as the worked example. One command makes a new project with or without the example.
+
+- Next.js, Fastify, Postgres through Drizzle, Redis rate limiting, Zod schemas shared by the web app and the API
+- Playwright browser tests at phone and desktop sizes, and axe accessibility checks on every screen in light and dark themes (0 violations; automated checks catch only part of real problems)
+- CI also builds and tests a freshly made project on every push
+
 ## Experience, in short
 
 - **AI4Invest** (2026): multi-agent market intelligence for Indian indexes, a live market-data platform and a news engine; led a four-person team
